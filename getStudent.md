@@ -141,7 +141,6 @@
     "status": true,
     "context": [
         {
-            "student": {
                 "idCard": "11xxxxxxxxx61",
                 "personId": "25xxxxxxx7",
                 "email": "texxxxxxx@gmail.com",
