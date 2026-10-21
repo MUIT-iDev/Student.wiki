@@ -149,7 +149,6 @@ muitpasswaf2025{base64(object)}
   "status": true,
   "context": [
     {
-      "student": {
         "idCard": "11xxxxxxxxx61",
         "personId": "25xxxxxxx7",
         "email": "texxxxxxx@gmail.com",
@@ -197,7 +196,7 @@ muitpasswaf2025{base64(object)}
         "phoneNumberCurrent": null,
         "mobileNumberCurrent": "0xxxxxxxxx",
         "faxNumberCurrent": null
-      }
+      
     }
   ],
   "message": null,
