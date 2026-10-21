@@ -120,6 +120,9 @@ muitpasswaf2025{base64(object)}
 | `programCode` | string | รหัสหลักสูตร |
 | `majorCode` | string | รหัสสาขาวิชา |
 | `groupNum` | string | เลขกลุ่ม |
+| `progLevel` | string | ชื่อย่อระดับการศึกษา |
+| `dLevelTh` | string | ชื่อระดับการศึกษาภาษาไทย |
+| `dLevelEn` | string | ชื่อระดับการศึกษาภาษาอังกฤษ |
 | `progNameTh` | string | ชื่อหลักสูตรภาษาไทย |
 | `progNameEn` | string | ชื่อหลักสูตรภาษาอังกฤษ |
 | `class` | integer | ระดับชั้น |
@@ -183,6 +186,9 @@ muitpasswaf2025{base64(object)}
         "programCode": "RANSB",
         "majorCode": "-",
         "groupNum": "0",
+        "progLevel": "B",
+        "dLevelTh": "ปริญญาตรี",
+        "dLevelEn": "Bachelor",
         "progNameTh": "พยาบาลศาสตรบัณฑิต",
         "progNameEn": "NURSING SCIENCE",
         "class": 1,
